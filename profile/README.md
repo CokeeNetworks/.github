@@ -1,12 +1,5 @@
 ## Hi there 👋
 
-#We are Cokee Networks Technologies.
-
-🙋‍♀️We are tyring to make useful & beautiful softwares and hardwares.
-
-If you want to join us,plz email to bluecitycitynetwork@outlook.com
-
-best wishes!
 <!--
 
 **Here are some ideas to get you started:**
